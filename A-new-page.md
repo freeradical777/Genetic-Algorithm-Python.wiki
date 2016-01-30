@@ -1,1 +1,0 @@
-A new page for a new world of possibilities.
